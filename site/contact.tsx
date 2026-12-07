@@ -21,13 +21,15 @@ export default class Contact extends React.Component {
     text: null
   };
 
-  private inputCheck(type: InputType, input: React.FormEvent<HTMLInputElement | HTMLTextAreaElement>) {
+  private inputCheck(type: InputType, input: React.FormEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     if (type === 'kind' && input.currentTarget.value === 'eew-secondary-use') {
       this.values.text = null;
     }
     if (input.currentTarget.checkValidity()) {
       errorMags[type] = null;
-      this.values[type] = input.currentTarget.value;
+      if (type !== 'all') {
+        this.values[type] = input.currentTarget.value;
+      }
     } else {
       if (type === 'name') {
         errorMags.name = '入力してください（最大64文字）';
@@ -41,7 +43,9 @@ export default class Contact extends React.Component {
       if (type === 'text') {
         errorMags.text = '入力してください（最大4096文字）';
       }
-      this.values[type] = null;
+      if (type !== 'all') {
+        this.values[type] = null;
+      }
     }
 
     this.setState({ errorMags });
@@ -84,6 +88,8 @@ export default class Contact extends React.Component {
         <div className={styles.contact}>
           <h1>お問い合わせ</h1>
           <p>このページを利用するか、「support#dmdata.jp」(#を@に変更してください)宛にメールを送信してください。</p>
+          <p style={{ color: '#ff4343' }}>本ページまたはメール宛ての営業メールはお断りいたします。</p>
+          <hr style={{ margin: 0 }}/>
           <p>すべての項目が必須項目です。</p>
           <div className={styles.form}>
             <form action="/contact-post" method="post" id="forms" autoComplete="off">
