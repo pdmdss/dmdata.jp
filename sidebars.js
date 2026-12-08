@@ -412,7 +412,26 @@ const sidebar = {
                 'jmafile/jf06610',
                 'jmafile/jf06111',
                 'jmafile/jf06112',
-                'jmafile/jf07010'
+                'jmafile/jf07010',
+                'jmafile/jf01010',
+                'jmafile/jf01020',
+                'jmafile/jf01031',
+                'jmafile/jf01032',
+                'jmafile/jf01033',
+                'jmafile/jf01050',
+                'jmafile/jf01060',
+                'jmafile/jf01090',
+                'jmafile/jf01110',
+                'jmafile/jf01121',
+                'jmafile/jf01122',
+                'jmafile/jf01123',
+                'jmafile/jf01140',
+                'jmafile/jf01151',
+                'jmafile/jf01152',
+                'jmafile/jf01153',
+                'jmafile/jf01210',
+                'jmafile/jf01710',
+                'jmafile/jf01715'
             ]
         }
     ]

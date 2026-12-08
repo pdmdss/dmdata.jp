@@ -30,642 +30,1063 @@ DMDATA.JP では以下の通り区分を分けて配信を行っています。
 * 線状降水帯予測マップ（jmafile.met-slmcs）
 * 台風の暴風域に入る確率（Ｒ２）（jmafile.met-wsp）
 * 天気分布予報（jmafile.met-gwf）
+* 以下について現在、利用を開始できません
+  * 全球数値予想モデルGPV（全球域）（jmafile.gsm-global）
+  * 全球数値予想モデルGPV（日本域）（jmafile.gsm-jpn）
+  * GSMガイダンス（jmafile.gsm-guidance）
+  * GEPS 全球域 週間アンサンブル（jmafile.epsg-global）
+  * GEPS 日本域 週間アンサンブル（jmafile.epsg-jpn）
+  * GEPS 週間ガイダンス（jmafile.epsw-jpn）
+  * MSM （jmafile.msm-jpn）
+  * MSMガイダンス（jmafile.msm-guidance）
+  * MEPS（jmafile.meps-jpn）
+  * MEPSガイダンス（jmafile.meps-guidance）
+  * LFM（jmafile.lfm-jpn）
+  * GSM 熱帯低気圧渦変数（jmafile.gsm-vor）
+  * GEPS 熱帯低気圧渦変数（jmafile.epsg-vor）
+
 
 ## 配信データのリスト
 
 
 <table>
     <thead>
-    <tr>
-        <th colSpan={2}>区分名</th>
-        <th colSpan={2}>区分API名</th>
-        <th rowSpan={2}>備考</th>
-    </tr>
-    <tr>
-        <th></th>
-        <th>資料名</th>
-        <th>データ識別名(HEADER_VALUES)</th>
-        <th>データ形式</th>
-    </tr>
+        <tr>
+            <th colSpan={2}>区分名</th>
+            <th colSpan={2}>区分API名</th>
+            <th rowSpan={2}>備考</th>
+        </tr>
+        <tr>
+            <th></th>
+            <th>資料名</th>
+            <th>データ識別名(HEADER_VALUES)</th>
+            <th>データ形式</th>
+        </tr>
     </thead>
     <tbody>
-    <tr>
-        <td colSpan={2}>北西太平洋高解像度日別海面水温解析格子点資料</td>
-        <td colSpan={2}>jmafile.ocn-ssta</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf02140">北西太平洋高解像度日別海面水温解析格子点資料</a></td>
-        <td>
-            <p>OCN_GPV_Rnwpa_Gll0p1deg_Pss_AyyyyMMddhh</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>北西太平洋高解像度日別海面水温解析格子点資料</td>
+            <td colSpan={2}>jmafile.ocn-ssta</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf02140">北西太平洋高解像度日別海面水温解析格子点資料</a>
+            </td>
+            <td>
+                <p>OCN_GPV_Rnwpa_Gll0p1deg_Pss_AyyyyMMddhh</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>ひまわりによる海面水温格子点資料</td>
-        <td colSpan={2}>jmafile.ocn-ssto</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf02130">ひまわりによる海面水温格子点資料</a></td>
-        <td>
-            <p>OCN_GPV_Rjp_Gll0p02deg_Pss_OyyyyMMddhh</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>ひまわりによる海面水温格子点資料</td>
+            <td colSpan={2}>jmafile.ocn-ssto</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf02130">ひまわりによる海面水温格子点資料</a>
+            </td>
+            <td>
+                <p>OCN_GPV_Rjp_Gll0p02deg_Pss_OyyyyMMddhh</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>5分毎全国合成レーダーGPV</td>
-        <td colSpan={2}>jmafile.rdr-nc5min</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03011">5分毎250mメッシュ全国合成レーダー降水強度GPV</a></td>
-        <td>
-            <p>RDR_GPV_Ggis0p25km_Pri60lv_Aper5min_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03012">5分毎1kmメッシュ全国合成レーダーエコー頂高度GPV</a></td>
-        <td>
-            <p>RDR_GPV_Ggis1km_Phhlv_Aper5min_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>5分毎全国合成レーダーGPV</td>
+            <td colSpan={2}>jmafile.rdr-nc5min</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03011">5分毎250mメッシュ全国合成レーダー降水強度GPV</a>
+            </td>
+            <td>
+                <p>RDR_GPV_Ggis0p25km_Pri60lv_Aper5min_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03012">5分毎1kmメッシュ全国合成レーダーエコー頂高度GPV</a>
+            </td>
+            <td>
+                <p>RDR_GPV_Ggis1km_Phhlv_Aper5min_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>速報版解析雨量・速報版降水短時間予報</td>
-        <td colSpan={2}>jmafile.srf-p10</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03120">速報版解析雨量</a></td>
-        <td>
-            <p>SRF_GPV_Ggis1km_Prr60lv_Aper10min_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03121">速報版降水短時間予報</a></td>
-        <td>
-            <p>SRF_GPV_Ggis1km_Prr60lv_Fper10min_FH01-06</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>速報版解析雨量・速報版降水短時間予報</td>
+            <td colSpan={2}>jmafile.srf-p10</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03120">速報版解析雨量</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Ggis1km_Prr60lv_Aper10min_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03121">速報版降水短時間予報</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Ggis1km_Prr60lv_Fper10min_FH01-06</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>解析雨量・降水短時間予報・降水15時間予報</td>
-        <td colSpan={2}>jmafile.srf-rrp</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03130">解析雨量</a></td>
-        <td>
-            <p>SRF_GPV_Ggis1km_Prr60lv_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03131">降水短時間予報</a></td>
-        <td>
-            <p>SRF_GPV_Ggis1km_Prr60lv_FH01-06</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03190">降水15時間予報</a></td>
-        <td>
-            <p>SRF_GPV_Gll5km_Prr60lv_FH07-15</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03090">線状降水帯の雨域</a></td>
-        <td>
-            <p>MET_INF_Pslmcs_Fper10min_FH0000-0030</p>
-        </td>
-        <td>シェープファイル</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>解析雨量・降水短時間予報・降水15時間予報</td>
+            <td colSpan={2}>jmafile.srf-rrp</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03130">解析雨量</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Ggis1km_Prr60lv_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03131">降水短時間予報</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Ggis1km_Prr60lv_FH01-06</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03190">降水15時間予報</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Gll5km_Prr60lv_FH07-15</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03090">線状降水帯の雨域</a>
+            </td>
+            <td>
+                <p>MET_INF_Pslmcs_Fper10min_FH0000-0030</p>
+            </td>
+            <td>シェープファイル</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>解析積雪深・解析降雪量・降雪短時間予報</td>
-        <td colSpan={2}>jmafile.srf-sdf</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03711">解析積雪深</a></td>
-        <td>
-            <p>SRF_GPV_Gll5km_Psdlv_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03712">解析降雪量</a></td>
-        <td>
-            <p>SRF_GPV_Gll5km_Psflv_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03721">降雪短時間予報（積雪の深さ）</a></td>
-        <td>
-            <p>SRF_GPV_Gll5km_Psdlv_FH01-06</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03722">降雪短時間予報（降雪量）</a></td>
-        <td>
-            <p>SRF_GPV_Gll5km_Psflv_FH01-06</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>解析積雪深・解析降雪量・降雪短時間予報</td>
+            <td colSpan={2}>jmafile.srf-sdf</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03711">解析積雪深</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Gll5km_Psdlv_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03712">解析降雪量</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Gll5km_Psflv_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03721">降雪短時間予報（積雪の深さ）</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Gll5km_Psdlv_FH01-06</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03722">降雪短時間予報（降雪量）</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Gll5km_Psflv_FH01-06</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>大気解析GPV</td>
-        <td colSpan={2}>jmafile.srf-p10</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03210">三十分大気解析GPV</a></td>
-        <td>
-            <p>FLA_GPV_Rjp_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>大気解析GPV</td>
+            <td colSpan={2}>jmafile.srf-p10</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03210">三十分大気解析GPV</a>
+            </td>
+            <td>
+                <p>FLA_GPV_Rjp_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>竜巻発生確度ナウキャスト</td>
-        <td colSpan={2}>jmafile.nowc-phw</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03140">竜巻発生確度ナウキャスト</a></td>
-        <td>
-            <p>NOWC_GPV_Ggis10km_Pphw10_FH0000-0100</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>竜巻発生確度ナウキャスト</td>
+            <td colSpan={2}>jmafile.nowc-phw</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03140">竜巻発生確度ナウキャスト</a>
+            </td>
+            <td>
+                <p>NOWC_GPV_Ggis10km_Pphw10_FH0000-0100</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>雷ナウキャスト</td>
-        <td colSpan={2}>jmafile.nowc-lts</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03150">雷ナウキャスト</a></td>
-        <td>
-            <p>NOWC_GPV_Ggis1km_Plts10_FH0000-0100</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>雷ナウキャスト</td>
+            <td colSpan={2}>jmafile.nowc-lts</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03150">雷ナウキャスト</a>
+            </td>
+            <td>
+                <p>NOWC_GPV_Ggis1km_Plts10_FH0000-0100</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>推計気象分布</td>
-        <td colSpan={2}>jmafile.obs-tms</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td rowSpan={2}></td>
-        <td rowSpan={2}><a href="jf03511">推計気象分布（気温）</a></td>
-        <td>
-            <p>OBS_GPV_Rjp_Ggis1km_Ptt_AyyyyMMddhhmm</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>
-            <p>OBS_GPV_Rjp_Ggis1km_Ptt_AyyyyMMddhhmm_N1</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td>2027年03月頃から</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03512">推計気象分布（天気）</a></td>
-        <td>
-            <p>OBS_GPV_Rjp_Ggis1km_Pwm_AyyyyMMddhhmm</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03513">推計気象分布（日照時間）</a></td>
-        <td>
-            <p>OBS_GPV_Rjp_Ggis1km_Pds60_AyyyyMMddhhmm</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03514">推計気象分布（湿度）</a></td>
-        <td>
-            <p>OBS_GPV_Rjp_Ggis1km_Prh_AyyyyMMddhhmm</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td>2027年03月頃から<br/>本サービス配信未確定</td>
-    </tr>
+        <tr>
+            <td colSpan={2}>推計気象分布</td>
+            <td colSpan={2}>jmafile.obs-tms</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowSpan={2}></td>
+            <td rowSpan={2}>
+                <a href="jf03511">推計気象分布（気温）</a>
+            </td>
+            <td>
+                <p>OBS_GPV_Rjp_Ggis1km_Ptt_AyyyyMMddhhmm</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
+                <p>OBS_GPV_Rjp_Ggis1km_Ptt_AyyyyMMddhhmm_N1</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td>2027年03月頃から</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03512">推計気象分布（天気）</a>
+            </td>
+            <td>
+                <p>OBS_GPV_Rjp_Ggis1km_Pwm_AyyyyMMddhhmm</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03513">推計気象分布（日照時間）</a>
+            </td>
+            <td>
+                <p>OBS_GPV_Rjp_Ggis1km_Pds60_AyyyyMMddhhmm</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03514">推計気象分布（湿度）</a>
+            </td>
+            <td>
+                <p>OBS_GPV_Rjp_Ggis1km_Prh_AyyyyMMddhhmm</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td>2027年03月頃から<br/>本サービス配信未確定</td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>黄砂解析予測モデル格子点値</td>
-        <td colSpan={2}>jmafile.msg-ys</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03261">黄砂解析予測モデル格子点値（解析値）</a></td>
-        <td>
-            <p>MSG_GPV_Gll0p5deg_Pys_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03262">黄砂解析予測モデル格子点値（予測値）</a></td>
-        <td>
-            <p>MSG_GPV_Gll0p5deg_Pys_FCST_FyyyyMMddhh-yyyyMMddhh</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>黄砂解析予測モデル格子点値</td>
+            <td colSpan={2}>jmafile.msg-ys</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03261">黄砂解析予測モデル格子点値（解析値）</a>
+            </td>
+            <td>
+                <p>MSG_GPV_Gll0p5deg_Pys_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03262">黄砂解析予測モデル格子点値（予測値）</a>
+            </td>
+            <td>
+                <p>MSG_GPV_Gll0p5deg_Pys_FCST_FyyyyMMddhh-yyyyMMddhh</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>新形式地域気象観測報</td>
-        <td colSpan={2}>jmafile.obs-amds</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td rowSpan={4}></td>
-        <td><a href="jf03310">新形式地域気象観測報（定時報）</a></td>
-        <td>
-            <p>OBS_AMDS_Rjp_N#</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td rowSpan={4}>BUFR4</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>遅延報</td>
-        <td>
-            <p>OBS_AMDSRR_Rjp_N#</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>修正報</td>
-        <td>
-            <p>OBS_AMDSCC_Rjp_N#</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>修正報（気象業務支援センター集約データ）</td>
-        <td>
-            <p>OBS_AMDSCC</p>
-        </td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>新形式地域気象観測報</td>
+            <td colSpan={2}>jmafile.obs-amds</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowSpan={4}></td>
+            <td>
+                <a href="jf03310">新形式地域気象観測報（定時報）</a>
+            </td>
+            <td>
+                <p>OBS_AMDS_Rjp_N#</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td rowSpan={4}>BUFR4</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>遅延報</td>
+            <td>
+                <p>OBS_AMDSRR_Rjp_N#</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>修正報</td>
+            <td>
+                <p>OBS_AMDSCC_Rjp_N#</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>修正報（気象業務支援センター集約データ）</td>
+            <td>
+                <p>OBS_AMDSCC</p>
+            </td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>地上気象観測1分値データ</td>
-        <td colSpan={2}>jmafile.obs-1min</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03320">地上気象観測1分値データ</a></td>
-        <td>
-            <p>OBS_SURF_Rjp_Opermin</p>
-        </td>
-        <td>JMASF</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>地上気象観測1分値データ</td>
+            <td colSpan={2}>jmafile.obs-1min</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03320">地上気象観測1分値データ</a>
+            </td>
+            <td>
+                <p>OBS_SURF_Rjp_Opermin</p>
+            </td>
+            <td>JMASF</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>ウインドプロファイラ</td>
-        <td colSpan={2}>jmafile.wpr-aww</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf03410">ウィンドプロファイラデータ 10分毎観測データ</a></td>
-        <td>
-            <p>WPR_SEQ_RS-all_Pww</p>
-        </td>
-        <td>BUFR4</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>ウインドプロファイラ</td>
+            <td colSpan={2}>jmafile.wpr-aww</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf03410">ウィンドプロファイラデータ 10分毎観測データ</a>
+            </td>
+            <td>
+                <p>WPR_SEQ_RS-all_Pww</p>
+            </td>
+            <td>BUFR4</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>天気図画像ファイル</td>
-        <td colSpan={2}>jmafile.met-cht</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf04100">天気図画像ファイル</a></td>
-        <td>配信の種別が多いため、別記</td>
-        <td>PNG / PDF</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>天気図画像ファイル</td>
+            <td colSpan={2}>jmafile.met-cht</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf04100">天気図画像ファイル</a>
+            </td>
+            <td>配信の種別が多いため、別記</td>
+            <td>PNG / PDF</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>大雨警報（土砂災害）の危険度分布</td>
-        <td colSpan={2}>jmafile.met-dosha</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06035">土砂キキクル</a></td>
-        <td>
-            <p>MET_INF_Jdosha_Ggis1km_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>大雨警報（土砂災害）の危険度分布</td>
+            <td colSpan={2}>jmafile.met-dosha</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06035">土砂キキクル</a>
+            </td>
+            <td>
+                <p>MET_INF_Jdosha_Ggis1km_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>警報危険度分布</td>
-        <td colSpan={2}>jmafile.met-flood</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06310">浸水キキクル</a></td>
-        <td>
-            <p>MET_GPV_Ggis1km_Plic_Aper10min_FH0000-0100</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06320">洪水キキクル</a></td>
-        <td>
-            <p>MET_GPV_Ggis1km_Plfc_Aper10min_FH0000-0300</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06330">洪水キキクル（流路）</a></td>
-        <td>
-            <p>MET_INF_Jfloodriskmap</p>
-        </td>
-        <td>シェープファイル</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06340">大雨キキクル</a></td>
-        <td>
-            <p>MET_GPV_Ggis1km_Plfdc_Aper10min_FH0000-0300</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>警報危険度分布</td>
+            <td colSpan={2}>jmafile.met-flood</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06310">浸水キキクル</a>
+            </td>
+            <td>
+                <p>MET_GPV_Ggis1km_Plic_Aper10min_FH0000-0100</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06320">洪水キキクル</a>
+            </td>
+            <td>
+                <p>MET_GPV_Ggis1km_Plfc_Aper10min_FH0000-0300</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06330">洪水キキクル（流路）</a>
+            </td>
+            <td>
+                <p>MET_INF_Jfloodriskmap</p>
+            </td>
+            <td>シェープファイル</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06340">大雨キキクル</a>
+            </td>
+            <td>
+                <p>MET_GPV_Ggis1km_Plfdc_Aper10min_FH0000-0300</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>土壌雨量指数</td>
-        <td colSpan={2}>jmafile.srf-sw</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06251">土壌雨量指数実況値</a></td>
-        <td>
-            <p>SRF_GPV_Ggis1km_Psw_Aper10min_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06252">土壌雨量指数6時間予想値</a></td>
-        <td>
-            <p>SRF_GPV_Ggis1km_Psw_Fper10min_FH01-06</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>土壌雨量指数</td>
+            <td colSpan={2}>jmafile.srf-sw</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06251">土壌雨量指数実況値</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Ggis1km_Psw_Aper10min_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06252">土壌雨量指数6時間予想値</a>
+            </td>
+            <td>
+                <p>SRF_GPV_Ggis1km_Psw_Fper10min_FH01-06</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>流域雨量指数</td>
-        <td colSpan={2}>jmafile.met-roi</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06241">流域雨量指数実況値</a></td>
-        <td>
-            <p>MET_SEQ_Ggis1km_Proi_Aper10min_ANAL</p>
-            <p>MET_SEQ_Ggis1km_Proi_Aper10min_RJsuikei###_ANAL</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>BUFR4</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06242">流域雨量指数1時間予想</a></td>
-        <td>
-            <p>MET_SEQ_Ggis1km_Proi_Fper10min_FH0010-0100</p>
-            <p>MET_SEQ_Ggis1km_Proi_Fper10min_RJsuikei###_FH0010-0100</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>BUFR4</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td rowSpan={2}></td>
-        <td rowSpan={2}><a href="jf06243">流域雨量指数6時間予想</a></td>
-        <td>
-            <p>MET_SEQ_Ggis1km_Proi_Fper30min_FH</p>
-            <p>MET_SEQ_Ggis1km_Proi_Fper30min_RJsuikei###_FH01-06</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>BUFR4</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>
-            <p>MET_SEQ_Ggis1km_Proi_Fper10min_FH01-06</p>
-            <p>MET_SEQ_Ggis1km_Proi_Fper10min_RJsuikei###_FH01-06</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>BUFR4</td>
-        <td>2026/02/25 13:00 から</td>
-    </tr>
+        <tr>
+            <td colSpan={2}>流域雨量指数</td>
+            <td colSpan={2}>jmafile.met-roi</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06241">流域雨量指数実況値</a>
+            </td>
+            <td>
+                <p>MET_SEQ_Ggis1km_Proi_Aper10min_ANAL</p>
+                <p>MET_SEQ_Ggis1km_Proi_Aper10min_RJsuikei###_ANAL</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>BUFR4</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06242">流域雨量指数1時間予想</a>
+            </td>
+            <td>
+                <p>MET_SEQ_Ggis1km_Proi_Fper10min_FH0010-0100</p>
+                <p>MET_SEQ_Ggis1km_Proi_Fper10min_RJsuikei###_FH0010-0100</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>BUFR4</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowSpan={2}></td>
+            <td rowSpan={2}>
+                <a href="jf06243">流域雨量指数6時間予想</a>
+            </td>
+            <td>
+                <p>MET_SEQ_Ggis1km_Proi_Fper30min_FH</p>
+                <p>MET_SEQ_Ggis1km_Proi_Fper30min_RJsuikei###_FH01-06</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>BUFR4</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
+                <p>MET_SEQ_Ggis1km_Proi_Fper10min_FH01-06</p>
+                <p>MET_SEQ_Ggis1km_Proi_Fper10min_RJsuikei###_FH01-06</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>BUFR4</td>
+            <td>2026/02/25:から</td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>表面雨量指数</td>
-        <td colSpan={2}>jmafile.met-fpi</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06231">表面雨量指数実況値</a></td>
-        <td>
-            <p>MET_GPV_Ggis1km_Pfpi_Aper10min_ANAL</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06232">表面雨量指数1時間予想値</a></td>
-        <td>
-            <p>MET_GPV_Ggis1km_Pfpi_Fper10min_FH0010-0100</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td rowSpan={2}></td>
-        <td rowSpan={2}><a href="jf06233">表面雨量指数6時間予想値</a></td>
-        <td>
-            <p>MET_GPV_Ggis1km_Pfpi_Fper30min_FH01-06</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>
-            <p>MET_GPV_Ggis1km_Pfpi_Fper10min_FH01-06</p>
-        </td>
-        <td>GRIB2</td>
-        <td>2026/02/25 13:00 から</td>
-    </tr>
+        <tr>
+            <td colSpan={2}>表面雨量指数</td>
+            <td colSpan={2}>jmafile.met-fpi</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06231">表面雨量指数実況値</a>
+            </td>
+            <td>
+                <p>MET_GPV_Ggis1km_Pfpi_Aper10min_ANAL</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06232">表面雨量指数1時間予想値</a>
+            </td>
+            <td>
+                <p>MET_GPV_Ggis1km_Pfpi_Fper10min_FH0010-0100</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowSpan={2}></td>
+            <td rowSpan={2}>
+                <a href="jf06233">表面雨量指数6時間予想値</a>
+            </td>
+            <td>
+                <p>MET_GPV_Ggis1km_Pfpi_Fper30min_FH01-06</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
+                <p>MET_GPV_Ggis1km_Pfpi_Fper10min_FH01-06</p>
+            </td>
+            <td>GRIB2</td>
+            <td>2026/02/25:から</td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>線状降水帯予測マップ</td>
-        <td colSpan={2}>jmafile.met-slmcs</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06610">線状降水帯予測マップ</a></td>
-        <td>
-            <p>MET_GPV_Ggis20km_Pslmcs_Fper10min_FH0000-0300</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>線状降水帯予測マップ</td>
+            <td colSpan={2}>jmafile.met-slmcs</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06610">線状降水帯予測マップ</a>
+            </td>
+            <td>
+                <p>MET_GPV_Ggis20km_Pslmcs_Fper10min_FH0000-0300</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>台風の暴風域に入る確率（Ｒ２）</td>
-        <td colSpan={2}>jmafile.met-wsp</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06111">台風の暴風域に入る確率分布（Ｒ２）（格子点値）3時間ごとの確率</a></td>
-        <td>
-            <p>MET_GPV_Rjp_Jwsp50_FD0000-0500_NCccccnnn_NTYtttt</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf06112">台風の暴風域に入る確率分布（Ｒ２）（格子点値）積算確率</a></td>
-        <td>
-            <p>MET_GPV_Rjp_Jwsp50_FD0000-0500_JRintgrt_NCccccnnn_NTYtttt</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>台風の暴風域に入る確率（Ｒ２）</td>
+            <td colSpan={2}>jmafile.met-wsp</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06111">台風の暴風域に入る確率分布（Ｒ２）（格子点値）3時間ごとの確率</a>
+            </td>
+            <td>
+                <p>MET_GPV_Rjp_Jwsp50_FD0000-0500_NCccccnnn_NTYtttt</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf06112">台風の暴風域に入る確率分布（Ｒ２）（格子点値）積算確率</a>
+            </td>
+            <td>
+                <p>MET_GPV_Rjp_Jwsp50_FD0000-0500_JRintgrt_NCccccnnn_NTYtttt</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
     </tbody>
     <tbody>
-    <tr>
-        <td colSpan={2}>天気分布予報</td>
-        <td colSpan={2}>jmafile.met-gwf</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="jf07010">天気分布予報</a></td>
-        <td>
-            <p>MET_GPV_Gll5km_Jtenkibunpu_FHhh(-hh)_NJ000@@@</p>
-            <p>データ識別名の変数は資料を参照</p>
-        </td>
-        <td>GRIB2</td>
-        <td></td>
-    </tr>
+        <tr>
+            <td colSpan={2}>天気分布予報</td>
+            <td colSpan={2}>jmafile.met-gwf</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf07010">天気分布予報</a>
+            </td>
+            <td>
+                <p>MET_GPV_Gll5km_Jtenkibunpu_FHhh(-hh)_NJ000@@@</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>GSM 全球域</td>
+            <td colSpan={2}>jmafile.gsm-global</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01010">全球数値予報モデルGPV（全球域）</a>
+            </td>
+            <td>
+                <p>GSM_GPV_Rgl_FDddhh</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>GSM 日本域</td>
+            <td colSpan={2}>jmafile.gsm-jpn</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01020">全球数値予報モデルGPV（日本域）</a>
+            </td>
+            <td>
+                <p>GSM_GPV_Rjp_Gll0p1deg_Lsurf_FDddhh-DDHH</p>
+                <p>GSM_GPV_Rjp_Gll0p1deg_L-pall_FDddhh-DDHH</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>GSM ガイダンス</td>
+            <td colSpan={2}>jmafile.gsm-gum</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01031">GSMガイダンス（天気・降水量・発雷確率・降水確率）</a>
+            </td>
+            <td>
+                <p>GSM_GUID_Rjp_P-all_FH06-84_Toorg</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01032">GSMガイダンス（最大降水量・降雪量）</a>
+            </td>
+            <td>
+                <p>GSM_GUID_Rjp_Prrsf_FH06-84_Toorg</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01033">GSMガイダンス（視程）</a>
+            </td>
+            <td>
+                <p>GSM_GUID_Rjp_Pvis_FH03-84_Toorg</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>GEPS 全球域 週間アンサンブル</td>
+            <td colSpan={2}>jmafile.epsg-global</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01050">週間アンサンブル数値予報モデル（全球域）</a>
+            </td>
+            <td>
+                <p>EPSG_GPV_Rgl_Gll1p25deg_FDddhh-DDHH_EM-all</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>GEPS 日本域 週間アンサンブル</td>
+            <td colSpan={2}>jmafile.epsg-jpn</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01060">週間アンサンブル数値予報モデル（日本域）・台風アンサンブル数値予報モデルGPV</a>
+            </td>
+            <td>
+                <p>EPSG_GPV_Rjp_Gll0p375deg_Lsurf_FDddhh-DDHH</p>
+                <p>EPSG_GPV_Rjp_Gll0p375deg_L-pall_FDddhh-DDHH</p>
+                <p>EPST_GPV_Rjp_Gll0p375deg_Lsurf_FD0000-0512</p>
+                <p>EPST_GPV_Rjp_Gll0p375deg_L-pall_FD0000-0512</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>GEPS 週間ガイダンス</td>
+            <td colSpan={2}>jmafile.epsw-jpn</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01090">週間予報ガイダンス</a>
+            </td>
+            <td>
+                <p>EPSW_GUID_Rjp_P-all_FD01-08</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>MSM</td>
+            <td colSpan={2}>jmafile.msm-jpn</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01110">メソ数値予報モデルGPV（MSM）</a>
+            </td>
+            <td>
+                <p>MSM_GPV_Rjp_Lsurf_FHhh-HH</p>
+                <p>MSM_GPV_Rjp_L-pall_FHhh-HH</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>MSM ガイダンス</td>
+            <td colSpan={2}>jmafile.msm-gum</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01121">MSMガイダンス（天気・降水量・降水確率・発雷確率・降雪量・視程）</a>
+            </td>
+            <td>
+                <p>MSM_GUID_Rjp_Gll0p05deg_P-all_FH03-39_Toorg</p>
+                <p>MSM_GUID_Rjp_Gll0p05deg_P-all_FH03-78_Toorg</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01122">MSMガイダンス（最大降水量）</a>
+            </td>
+            <td>
+                <p>MSM_GUID_Rjp_Gll0p05deg_Prr_FH03-39_Toorg</p>
+                <p>MSM_GUID_Rjp_Gll0p05deg_Prr_FH03-78_Toorg</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01123">MSM大雨発生確率ガイダンス</a>
+            </td>
+            <td>
+                <p>MSM_GUID_Rjp_Gll0p05deg_Phr_FH03-39_Toorg</p>
+                <p>MSM_GUID_Rjp_Gll0p05deg_Phr_FH40-51_Toorg</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>MEPS</td>
+            <td colSpan={2}>jmafile.meps-jpn</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01140">メソアンサンブル数値予報モデルGPV（MEPS）</a>
+            </td>
+            <td>
+                <p>MEPS_GPV_Rjp_Lsurf_FHhh-HH</p>
+                <p>MEPS_GPV_Rjp_L-pall_FHhh-HH</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>MEPS ガイダンス</td>
+            <td colSpan={2}>jmafile.meps-gum</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01151">メソアンサンブルガイダンス（発雷確率・平均降水量）</a>
+            </td>
+            <td>
+                <p>MEPS_GUID_Rjp_P-all_FH03-39_Toorg</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01152">メソアンサンブルガイダンス（最大降水量・降雪量）</a>
+            </td>
+            <td>
+                <p>MEPS_GUID_Rjp_Prrsf_FH03-39_Toorg</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01153">MEPS大雨発生確率ガイダンス</a>
+            </td>
+            <td>
+                <p>MEPS_GUID_Rjp_Gll0p05deg_Phr_FH03-39_Toorg_EM##</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>LFM</td>
+            <td colSpan={2}>jmafile.lfm-jpn</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01210">局地数値予報モデルGPV（LFM）</a>
+            </td>
+            <td>
+                <p>LFM_GPV_Rjp_Gll1km_Lsurf_FHhhmm</p>
+                <p>LFM_GPV_Rjp_Gll2km_L-pall_FHhhmm</p>
+                <p>データ識別名の変数は資料を参照</p>
+            </td>
+            <td>GRIB2</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>GSM 熱帯低気圧渦変数</td>
+            <td colSpan={2}>jmafile.gsm-vor</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01710">熱帯低気圧渦変数（GSM）</a>
+            </td>
+            <td>
+                <p>GSM_SEQ_Ptcvor_FD0000-0600</p>
+            </td>
+            <td>BUFR4</td>
+            <td></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td colSpan={2}>GEPS 熱帯低気圧渦変数</td>
+            <td colSpan={2}>jmafile.epsg-vor</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <a href="jf01715">熱帯低気圧渦変数（GEPS）</a>
+            </td>
+            <td>
+                <p>EPSG_SEQ_Ptcvor_FD0000-1100</p>
+            </td>
+            <td>BUFR4</td>
+            <td></td>
+        </tr>
     </tbody>
 </table>
 
