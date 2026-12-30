@@ -41,6 +41,11 @@ const themeConfig = {
                 position: 'left'
             },
             {
+                href: 'https://wvm.jp/views',
+                label: 'Weather-ViewMap',
+                position: 'left'
+            },
+            {
                 type: 'html',
                 value: '<span>lastUpdate: ' + `${lastUpdate.getFullYear()}/${lastUpdate.getMonth() + 1}/${lastUpdate.getDate()}` + '</span>',
                 position: 'right'
