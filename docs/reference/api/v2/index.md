@@ -157,7 +157,7 @@ APIは標準的なエラーを次の通り返答します。
 <tr>
     <td>https://api.dmdata.jp/v2/parameter/earthquake/station</td>
     <td rowspan="3">20req/2min</td>
-    <td rowspan="3">ソフトウエアの起動時、または数日おきになどのみリクエストをお願いします。<br/> リクエストが多い場合制限を実施する場合があります。</td>
+    <td rowspan="3">ソフトウエアの起動時、または数日おきになどのみリクエストをお願いします。</td>
 </tr>
 <tr>
     <td>https://api.dmdata.jp/v2/parameter/tsunami/station</td>
@@ -168,7 +168,7 @@ APIは標準的なエラーを次の通り返答します。
 <tr>
     <td>https://data.api.dmdata.jp/v1/:id</td>
     <td rowspan="3">50req/5min</td>
-    <td rowspan="3">同じ`id`に対して短期間にリクエストを繰り返さないように実装してください。<br/> 定常的にリクエストが多い場合制限を実施する場合があります。</td>
+    <td rowspan="3">同じ`id`に対してに対してのリクエスト制限です。</td>
 </tr>
 <tr>
     <td>https://jmafiledata.api.dmdata.jp/v1/:id</td>
